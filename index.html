@@ -1,16 +1,12 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Aisya Saffiyah | Personal Portfolio</title>
 
     <style>
-
-        /* General Styling */
         * {
             margin: 0;
             padding: 0;
@@ -21,162 +17,213 @@
         body {
             font-family: Arial, sans-serif;
             background-color: #F7F1E8;
-            color: #4A3B32;
+            color: #5B4636;
             line-height: 1.7;
         }
 
-        /* Navigation Bar */
         header {
-            background-color: #5B4636;
-            color: #FFF9F0;
-            padding: 20px 8%;
+            background-color: #E8D8C5;
+            padding: 18px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            gap: 12px;
         }
 
         header h2 {
+            color: #5B4636;
             font-size: 22px;
         }
 
         nav a {
-            color: #FFF9F0;
+            color: #5B4636;
             text-decoration: none;
             margin-left: 18px;
+            font-weight: bold;
             font-size: 14px;
         }
 
         nav a:hover {
-            color: #E8D8C5;
+            color: #A68A72;
         }
 
-        /* Section Styling */
-        section {
-            padding: 60px 10%;
-        }
-
-        /* Home Page */
-        #home {
+        .home {
+            min-height: 85vh;
             background-color: #EDE1D2;
-            text-align: center;
-            padding: 100px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding: 60px 10%;
+            flex-wrap: wrap;
+            text-align: left;
         }
 
-        #home h1 {
+        .home img {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid #FFFDF9;
+        }
+
+        .home-text {
+            max-width: 550px;
+        }
+
+        .home-text h1 {
             font-size: 42px;
             color: #5B4636;
             margin-bottom: 10px;
         }
 
-        #home h3 {
-            color: #A68A72;
+        .home-text h3 {
+            color: #8B6F57;
             margin-bottom: 15px;
         }
 
-        .profile {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
+        .home-text p {
             margin-bottom: 20px;
-            border: 5px solid #FFF9F0;
         }
 
-        /* Button */
-        .btn {
+        .button {
             display: inline-block;
-            background-color: #6B5142;
+            background-color: #8B6F57;
             color: white;
-            padding: 10px 25px;
-            margin-top: 20px;
-            text-decoration: none;
+            padding: 11px 24px;
             border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
         }
 
-        .btn:hover {
-            background-color: #A68A72;
+        .button:hover {
+            background-color: #5B4636;
         }
 
-        /* Section Titles */
-        h2.section-title {
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: 30px;
             color: #5B4636;
-            margin-bottom: 20px;
-            font-size: 28px;
         }
 
-        /* Content Cards */
-        .card {
+        .about {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .about p {
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            background-color: #E8D8C5;
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background-color: #FFFDF9;
+            padding: 13px 25px;
+            border-radius: 12px;
+            font-weight: bold;
+            color: #6B5142;
+            box-shadow: 0 3px 10px rgba(91, 70, 54, 0.08);
+        }
+
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+        }
+
+        .project-card {
             background-color: #FFFDF9;
             padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(91, 70, 54, 0.10);
+            border: 1px solid #E8D8C5;
+        }
+
+        .project-card h3 {
+            color: #8B6F57;
+            margin-bottom: 12px;
+        }
+
+        .education {
+            background-color: #EDE1D2;
+        }
+
+        .education-card {
+            background-color: #FFFDF9;
+            max-width: 700px;
+            margin: 15px auto;
+            padding: 20px;
             border-radius: 12px;
-            margin-bottom: 20px;
-            box-shadow: 0 3px 12px rgba(91,70,54,0.08);
+            border-left: 5px solid #A68A72;
         }
 
-        .card h3 {
-            color: #6B5142;
-            margin-bottom: 10px;
+        .education-card h3 {
+            color: #8B6F57;
         }
 
-        /* Technical Skills */
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
+        .contact {
+            text-align: center;
         }
 
-        .skills span {
-            background-color: #E8D8C5;
-            color: #5B4636;
-            padding: 10px 18px;
-            border-radius: 20px;
+        .contact p {
+            margin-bottom: 12px;
         }
 
-        /* Contact */
-        #contact a {
-            color: #8A654D;
+        .contact a {
+            color: #8B6F57;
+            font-weight: bold;
+            text-decoration: none;
         }
 
-        /* Footer */
         footer {
             background-color: #5B4636;
-            color: #FFF9F0;
+            color: #FFFDF9;
             text-align: center;
             padding: 20px;
         }
 
-        /* Mobile Responsive Design */
         @media (max-width: 700px) {
-
             header {
-                flex-direction: column;
-                gap: 15px;
+                justify-content: center;
+                text-align: center;
             }
 
             nav a {
-                margin: 5px;
                 display: inline-block;
+                margin: 5px 8px;
             }
 
-            #home h1 {
-                font-size: 30px;
+            .home {
+                text-align: center;
             }
 
-            section {
-                padding: 45px 7%;
+            .home-text h1 {
+                font-size: 32px;
             }
         }
-
     </style>
-
 </head>
 
 <body>
 
-    <!-- Navigation -->
     <header>
-
         <h2>Aisya Saffiyah</h2>
 
         <nav>
@@ -187,190 +234,153 @@
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
         </nav>
-
     </header>
 
+    <section class="home" id="home">
 
-    <!-- 1. Home Page -->
-    <section id="home">
+        <img src="profile.png" alt="My Profile Picture">
 
-        <img src="profile.png"
-             alt="Illustrated Profile Avatar"
-             class="profile">
+        <div class="home-text">
+            <h1>Hello, I'm Aisya!</h1>
+            <h3>Data Science Student</h3>
 
-        <h1>Hello, I'm Aisya Saffiyah</h1>
+            <p>
+                Welcome to my personal portfolio website.
+                I am a Data Science student who enjoys exploring
+                technology, programming and data analysis.
+                I am always willing to learn new skills and
+                improve my knowledge.
+            </p>
 
-        <h3>Data Science Student</h3>
-
-        <p>
-            Welcome to my personal portfolio website.
-            I am passionate about technology, data analysis
-            and learning new skills to solve real-world problems.
-        </p>
-
-        <a href="#about" class="btn">
-            Learn More About Me
-        </a>
+            <a href="#about" class="button">Discover More</a>
+        </div>
 
     </section>
 
-
-    <!-- 2. About Me -->
     <section id="about">
+        <h2>About Me</h2>
 
-        <h2 class="section-title">About Me</h2>
-
-        <div class="card">
-
+        <div class="about">
             <p>
-                I am a Data Science student at the University
-                of Malaya. I am interested in data analysis,
-                programming and technology.
-
-                I enjoy learning new things, improving my
-                technical skills and exploring how data can
-                be used to solve problems and support better
-                decision-making.
+                I am currently a second-year Data Science student
+                at the University of Malaya.
             </p>
 
-        </div>
+            <p>
+                My interests include data analysis, programming,
+                problem-solving and learning how technology can
+                be used to solve real-world problems.
+            </p>
 
+            <p>
+                Through my studies and personal learning,
+                I hope to develop my technical skills and
+                gain more experience in the field of data science.
+            </p>
+        </div>
     </section>
 
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
 
-    <!-- 3. Technical Skills -->
-    <section id="skills">
-
-        <h2 class="section-title">Technical Skills</h2>
-
-        <div class="card">
-
-            <h3>Programming Languages</h3>
-
-            <div class="skills">
-                <span>Python</span>
-                <span>R</span>
-                <span>Java</span>
-                <span>HTML</span>
-                <span>CSS</span>
-            </div>
-
-            <br>
-
-            <h3>Software and Tools</h3>
-
-            <div class="skills">
-                <span>Google Colab</span>
-                <span>Power BI</span>
-                <span>GitHub</span>
-                <span>Microsoft Excel</span>
-            </div>
-
+        <div class="skills-container">
+            <div class="skill">Python</div>
+            <div class="skill">R Programming</div>
+            <div class="skill">Java</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Data Analysis</div>
+            <div class="skill">Power BI</div>
+            <div class="skill">Google Colab</div>
+            <div class="skill">Microsoft Excel</div>
+            <div class="skill">GitHub</div>
         </div>
-
     </section>
 
-
-    <!-- 4. Projects -->
     <section id="projects">
+        <h2>My Projects</h2>
 
-        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
 
-        <div class="card">
+            <div class="project-card">
+                <h3>Student Learning Behaviour Analysis</h3>
 
-            <h3>Project 1: Personal To-Do List Website</h3>
+                <p>
+                    A research project focusing on analysing
+                    student learning behaviour in online learning
+                    platforms using data analysis and clustering.
+                </p>
+            </div>
 
-            <p>
-                A simple website designed to help users
-                organise their daily tasks, manage activities
-                and keep track of their productivity.
-            </p>
+            <div class="project-card">
+                <h3>DompetKu Data Warehouse</h3>
+
+                <p>
+                    An academic project involving data warehouse
+                    design, transaction data analysis and
+                    the organisation of financial data.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Data Mining and Analysis</h3>
+
+                <p>
+                    A data mining project involving data
+                    preprocessing, classification and
+                    association rule mining to discover
+                    useful patterns from datasets.
+                </p>
+            </div>
 
         </div>
-
-        <div class="card">
-
-            <h3>Project 2: Weather Dashboard</h3>
-
-            <p>
-                A personal project that displays weather
-                information and provides users with a simple
-                way to explore weather conditions.
-            </p>
-
-        </div>
-
     </section>
 
+    <section class="education" id="education">
+        <h2>My Education</h2>
 
-    <!-- 5. Education -->
-    <section id="education">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="card">
-
+        <div class="education-card">
             <h3>University of Malaya</h3>
-
             <p>Bachelor's Degree in Data Science</p>
-
+            <p>Currently pursuing my second year of study.</p>
         </div>
 
-        <div class="card">
-
+        <div class="education-card">
             <h3>Kolej Matrikulasi Perak</h3>
-
             <p>Matriculation Programme</p>
-
         </div>
 
-        <div class="card">
-
+        <div class="education-card">
             <h3>Secondary Education</h3>
-
-            <p>SPM</p>
-
+            <p>Malaysian Certificate of Education (SPM)</p>
         </div>
-
     </section>
 
-
-    <!-- 6. Contact Information -->
-    <section id="contact">
-
-        <h2 class="section-title">Contact Me</h2>
-
-        <div class="card">
-
-            <p>
-                Email:
-                <a href="mailto:kn.aisyasaffiyah@gmail.com">
-                    kn.aisyasaffiyah@gmail.com
-                </a>
-            </p>
-
-            <p>
-                GitHub:
-                <a href="https://github.com/aisyasfyh">
-                    Visit My GitHub
-                </a>
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-    <footer>
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
 
         <p>
-            &copy; 2026 Aisya Saffiyah.
-            All Rights Reserved.
+            Feel free to reach out to me through email.
         </p>
 
+        <p>
+            Email:
+            <a href="mailto:kn.aisy asaffiyah@gmail.com">
+                kn.aisy asaffiyah@gmail.com
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/aisyasfyh" target="_blank">
+                github.com/aisyasfyh
+            </a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Aisya Saffiyah. All Rights Reserved.</p>
     </footer>
 
 </body>
-
 </html>
