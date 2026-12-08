@@ -1,12 +1,16 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aisya Saffiyah | Portfolio</title>
+
+    <title>Aisya Saffiyah | Personal Portfolio</title>
 
     <style>
+
+        /* General Styling */
         * {
             margin: 0;
             padding: 0;
@@ -16,14 +20,15 @@
 
         body {
             font-family: Arial, sans-serif;
-            background-color: #f5f7f5;
-            color: #333;
-            line-height: 1.6;
+            background-color: #F7F1E8;
+            color: #4A3B32;
+            line-height: 1.7;
         }
 
+        /* Navigation Bar */
         header {
-            background-color: #1f3d2b;
-            color: white;
+            background-color: #5B4636;
+            color: #FFF9F0;
             padding: 20px 8%;
             display: flex;
             justify-content: space-between;
@@ -36,70 +41,85 @@
         }
 
         nav a {
-            color: white;
+            color: #FFF9F0;
             text-decoration: none;
             margin-left: 18px;
             font-size: 14px;
         }
 
         nav a:hover {
-            color: #c5d9c7;
+            color: #E8D8C5;
         }
 
+        /* Section Styling */
         section {
             padding: 60px 10%;
         }
 
+        /* Home Page */
         #home {
-            background-color: #e5ede6;
+            background-color: #EDE1D2;
             text-align: center;
             padding: 100px 10%;
         }
 
         #home h1 {
             font-size: 42px;
-            color: #1f3d2b;
+            color: #5B4636;
             margin-bottom: 10px;
         }
 
         #home h3 {
-            color: #52745a;
+            color: #A68A72;
             margin-bottom: 15px;
         }
 
         .profile {
-            width: 140px;
-            height: 140px;
+            width: 150px;
+            height: 150px;
             border-radius: 50%;
             object-fit: cover;
             margin-bottom: 20px;
-            border: 4px solid white;
+            border: 5px solid #FFF9F0;
         }
 
+        /* Button */
         .btn {
             display: inline-block;
-            background-color: #1f3d2b;
+            background-color: #6B5142;
             color: white;
             padding: 10px 25px;
             margin-top: 20px;
             text-decoration: none;
-            border-radius: 5px;
+            border-radius: 25px;
         }
 
+        .btn:hover {
+            background-color: #A68A72;
+        }
+
+        /* Section Titles */
         h2.section-title {
-            color: #1f3d2b;
+            color: #5B4636;
             margin-bottom: 20px;
             font-size: 28px;
         }
 
+        /* Content Cards */
         .card {
-            background: white;
+            background-color: #FFFDF9;
             padding: 25px;
-            border-radius: 10px;
+            border-radius: 12px;
             margin-bottom: 20px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            box-shadow: 0 3px 12px rgba(91,70,54,0.08);
         }
 
+        .card h3 {
+            color: #6B5142;
+            margin-bottom: 10px;
+        }
+
+        /* Technical Skills */
         .skills {
             display: flex;
             flex-wrap: wrap;
@@ -107,29 +127,28 @@
         }
 
         .skills span {
-            background: #dce9de;
-            color: #1f3d2b;
+            background-color: #E8D8C5;
+            color: #5B4636;
             padding: 10px 18px;
             border-radius: 20px;
         }
 
-        .card h3 {
-            color: #1f3d2b;
-            margin-bottom: 10px;
-        }
-
+        /* Contact */
         #contact a {
-            color: #1f3d2b;
+            color: #8A654D;
         }
 
+        /* Footer */
         footer {
-            background-color: #1f3d2b;
-            color: white;
+            background-color: #5B4636;
+            color: #FFF9F0;
             text-align: center;
             padding: 20px;
         }
 
+        /* Mobile Responsive Design */
         @media (max-width: 700px) {
+
             header {
                 flex-direction: column;
                 gap: 15px;
@@ -148,13 +167,16 @@
                 padding: 45px 7%;
             }
         }
+
     </style>
+
 </head>
 
 <body>
 
     <!-- Navigation -->
     <header>
+
         <h2>Aisya Saffiyah</h2>
 
         <nav>
@@ -165,12 +187,16 @@
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
         </nav>
+
     </header>
+
 
     <!-- 1. Home Page -->
     <section id="home">
 
-        <img src="profile.jpg" alt="My Profile Photo" class="profile">
+        <img src="profile.png"
+             alt="Illustrated Profile Avatar"
+             class="profile">
 
         <h1>Hello, I'm Aisya Saffiyah</h1>
 
@@ -182,9 +208,12 @@
             and learning new skills to solve real-world problems.
         </p>
 
-        <a href="#about" class="btn">Learn More About Me</a>
+        <a href="#about" class="btn">
+            Learn More About Me
+        </a>
 
     </section>
+
 
     <!-- 2. About Me -->
     <section id="about">
@@ -192,6 +221,7 @@
         <h2 class="section-title">About Me</h2>
 
         <div class="card">
+
             <p>
                 I am a Data Science student at the University
                 of Malaya. I am interested in data analysis,
@@ -202,9 +232,11 @@
                 be used to solve problems and support better
                 decision-making.
             </p>
+
         </div>
 
     </section>
+
 
     <!-- 3. Technical Skills -->
     <section id="skills">
@@ -238,6 +270,7 @@
 
     </section>
 
+
     <!-- 4. Projects -->
     <section id="projects">
 
@@ -245,29 +278,30 @@
 
         <div class="card">
 
-            <h3>Project 1: Student Learning Behaviour Analysis</h3>
+            <h3>Project 1: Personal To-Do List Website</h3>
 
             <p>
-                A research project that focuses on analysing
-                student learning behaviour in online learning
-                platforms using data analysis and clustering.
+                A simple website designed to help users
+                organise their daily tasks, manage activities
+                and keep track of their productivity.
             </p>
 
         </div>
 
         <div class="card">
 
-            <h3>Project 2: DompetKu Data Warehouse</h3>
+            <h3>Project 2: Weather Dashboard</h3>
 
             <p>
-                An academic project involving data warehouse
-                design, transaction analysis and fraud detection
-                for a digital wallet system.
+                A personal project that displays weather
+                information and provides users with a simple
+                way to explore weather conditions.
             </p>
 
         </div>
 
     </section>
+
 
     <!-- 5. Education -->
     <section id="education">
@@ -300,6 +334,7 @@
 
     </section>
 
+
     <!-- 6. Contact Information -->
     <section id="contact">
 
@@ -307,14 +342,16 @@
 
         <div class="card">
 
-            <p>Email:
-                <a href="mailto:your-email@example.com">
-                    your-email@example.com
+            <p>
+                Email:
+                <a href="mailto:kn.aisyasaffiyah@gmail.com">
+                    kn.aisyasaffiyah@gmail.com
                 </a>
             </p>
 
-            <p>GitHub:
-                <a href="https://github.com/">
+            <p>
+                GitHub:
+                <a href="https://github.com/aisyasfyh">
                     Visit My GitHub
                 </a>
             </p>
@@ -322,6 +359,7 @@
         </div>
 
     </section>
+
 
     <!-- Footer -->
     <footer>
@@ -334,4 +372,5 @@
     </footer>
 
 </body>
+
 </html>
